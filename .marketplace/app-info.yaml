@@ -1,0 +1,34 @@
+# Tagyard — marketplace listing.
+# Read by the marketplace from the default branch of this repo.
+
+name: Tagyard
+tagline: Install and update Android apps straight from their GitHub releases.
+
+description: |
+  Tagyard is the native Android client for the marketplace. Browse the apps
+  released on GitHub, install their APKs, and keep them up to date.
+
+  Search and filter the catalog, read descriptions, screenshots and release
+  notes, install an older build from the version history, or save the APK to
+  your files. A background check tells you when something you have installed
+  gets a new release.
+
+category: Utilities
+
+supported_os:
+  - android
+
+# Lets Tagyard recognise itself and offer its own updates.
+android_package: io.github.prateekthakur272.tagyard
+
+developer: Prateek Thakur
+website: https://github.com/prateekthakur272/Tagyard
+support_url: https://github.com/prateekthakur272/Tagyard/issues
+
+tags:
+  - app-store
+  - apk-installer
+  - github-releases
+  - android
+  - kotlin
+  - jetpack-compose
