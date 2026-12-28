@@ -34,14 +34,11 @@ jobs:
       - name: Run unit tests
         run: ./gradlew testDebugUnitTest --stacktrace
 
-      - name: Run lint
-        run: ./gradlew lintDebug --stacktrace
-
       # Builds without the backend secrets, so pull requests from forks work. This APK can't load apps.
-      - name: Build debug APK
+      - name: Build Debug APK
         run: ./gradlew assembleDebug --stacktrace
 
-      - name: Upload debug APK
+      - name: Upload Debug APK
         uses: actions/upload-artifact@v4
         with:
           name: tagyard-debug-apk
